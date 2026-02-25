@@ -1,5 +1,6 @@
 {
   "rewrites": [
-    { "source": "/linktree", "destination": "/linktree.html" }
+    { "source": "/linktree", "destination": "/linktree.html" },
+    { "source": "/rmkt", "destination": "/rmkt.html" }
   ]
 }
