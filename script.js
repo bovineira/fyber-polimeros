@@ -379,14 +379,14 @@ function renderProdutoCard(produto, isCarousel = false) {
         <p>${produto.descricao}</p>
         ${!isCarousel ? `
           <div class="produto-grid-card-actions">
-            <a href="https://wa.me/5500000000000?text=Olá,%20quero%20falar%20com%20um%20consultor%20da%20Fyber%20Polímeros%20sobre%20${encodeURIComponent(produto.nome)}" 
+            <a href="https://wa.me/557191049971?text=Olá,%20quero%20falar%20com%20um%20consultor%20da%20Fyber%20Polímeros%20sobre%20${encodeURIComponent(produto.nome)}" 
                class="btn btn-primary btn-whatsapp" target="_blank" rel="noopener">
               Falar no WhatsApp
             </a>
             <a href="produto-${produto.slug}.html" class="btn btn-secondary">Ver detalhes</a>
           </div>
         ` : `
-          <a href="https://wa.me/5500000000000?text=Olá,%20quero%20falar%20com%20um%20consultor%20da%20Fyber%20Polímeros%20sobre%20${encodeURIComponent(produto.nome)}" 
+          <a href="https://wa.me/557191049971?text=Olá,%20quero%20falar%20com%20um%20consultor%20da%20Fyber%20Polímeros%20sobre%20${encodeURIComponent(produto.nome)}" 
              class="btn btn-primary btn-whatsapp" target="_blank" rel="noopener">
             Falar no WhatsApp
           </a>

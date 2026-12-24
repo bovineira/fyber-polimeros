@@ -1,0 +1,109 @@
+/* Páginas de produto (produtos/*.html). Não é usado pela home. */
+
+.produto-colunas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+}
+
+.produto-cta-topo {
+  margin-bottom: 1.5rem;
+}
+
+/* Barra fixa de contato: só no celular */
+.barra-contato {
+  display: none;
+}
+
+@media (max-width: 968px) {
+  /* Epóxi: o produto vem antes da lista de categorias */
+  .produto-sidebar {
+    order: 2;
+    margin-bottom: 0;
+  }
+
+  .produto-page-container {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .produto-colunas {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  /* !important: estes valores estão escritos direto no HTML das páginas */
+  main section {
+    padding-top: 0.75rem !important;
+  }
+
+  .produto-page-container {
+    padding-top: 0.5rem;
+  }
+
+  .produto-colunas > div:first-child > img {
+    height: clamp(170px, 28vh, 240px) !important;
+  }
+
+  .produto-miniaturas:empty {
+    display: none;
+  }
+
+  .produto-colunas h1 {
+    margin-bottom: 1rem !important;
+    font-size: clamp(1.625rem, 8vw, 2rem);
+  }
+
+  .produto-cta-topo {
+    display: none;
+  }
+
+  body {
+    padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .barra-contato {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 900;
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.625rem 0.75rem calc(0.625rem + env(safe-area-inset-bottom, 0px));
+    background: #fff;
+    border-top: 1px solid #dde1e8;
+  }
+
+  .barra-contato a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    padding: 0 0.75rem;
+    border-radius: 8px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .barra-whatsapp {
+    flex: 1;
+    background: #0b7a3e;
+    color: #fff;
+  }
+
+  .barra-ligar {
+    flex: 0 0 84px;
+    border: 1px solid #0200d2;
+    color: #0200d2;
+  }
+
+  .barra-contato a:focus-visible {
+    outline: 3px solid #14171f;
+    outline-offset: 2px;
+  }
+}

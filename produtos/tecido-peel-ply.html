@@ -160,6 +160,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       }
     }
   </style>
+  <link rel="stylesheet" href="../produto.css">
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -220,10 +221,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- Produto Hero -->
     <section style="padding: 2rem;">
       <div style="max-width: 1400px; margin: 0 auto;">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start;">
+        <div class="produto-colunas">
           <div class="produto-galeria">
             <img id="imagemPrincipal" 
-                 src="../assets/img/produtos/fibra-de-vidro/tecido-peel-ply/1.jpg" 
+                 src="../assets/img/produtos/fibra-de-vidro/tecido-peel-ply/1.webp" 
                  alt="Tecido Peel Ply" 
                  class="produto-imagem-principal"
                  onclick="abrirModal(0)"
@@ -232,6 +233,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
           <div>
             <h1 style="color: var(--azul-escuro); margin-bottom: 1.5rem;">Tecido Peel Ply</h1>
+            <a href="https://wa.me/557191049971?text=Olá,%20quero%20solicitar%20um%20orçamento%20para%20Tecido%20Peel%20Ply" class="btn btn-primary btn-whatsapp produto-cta-topo" target="_blank" rel="noopener">Solicitar orçamento</a>
             
             <div style="margin-bottom: 2rem; line-height: 1.8;">
               <p><strong>Tecido Peel Ply de alta qualidade</strong> desenvolvido especialmente para aplicações em laminados compostos. Este tecido técnico é essencial para obter um acabamento superficial rugoso e uniforme, ideal para preparação de superfícies que receberão camadas adicionais de resina ou gel coat.</p>
@@ -272,6 +274,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </section>
   </main>
+  <div class="barra-contato">
+    <a href="https://wa.me/557191049971?text=Olá,%20quero%20solicitar%20um%20orçamento%20para%20Tecido%20Peel%20Ply" class="barra-whatsapp" target="_blank" rel="noopener">Solicitar orçamento no WhatsApp</a>
+    <a href="tel:+557132887888" class="barra-ligar">Ligar</a>
+  </div>
 
   <!-- Modal para visualização em tela cheia -->
   <div id="modalGaleria" class="modal-galeria" onclick="fecharModal(event)">
